@@ -32,5 +32,3 @@ The game compiles without additional setup.
 
 ## Building
 Run `lime test <PLATFORM>` to build and launch the game for your platform. (for example, `lime test windows`)
-
-# [Back To Main Page](MAIN_PAGE.md)
