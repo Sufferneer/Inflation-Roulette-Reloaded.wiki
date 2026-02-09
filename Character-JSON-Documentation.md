@@ -83,4 +83,3 @@ When popped, how much should the camera be offset when focusing on the character
 The first value is the X position offset while the second value is the Y position offset.
 ### "pointerOffset"
 #### (UNUSED) Array of Integers
-# [Back To Main Page](MAIN_PAGE.md)
