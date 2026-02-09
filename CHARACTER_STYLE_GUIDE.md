@@ -13,7 +13,7 @@ Although offsets for each character animation can be tweaked, it is not suggeste
 ## Your Character, Your Art
 Of course, not saying that you mustn't follow the art style, but as of now, all character sprites made are measly programmer art. Artists are encouraged to draw and animate with their own style, and there is nothing wrong about it.
 
-![Goober hanging out with OCs of different art styles.](images/any_art_style_welcome.png)
+![Goober hanging out with OCs of different art styles.](../docsimages/any_art_style_welcome.png)
 
 *Goober hanging out with OCs of different art styles.*
 
