@@ -11,5 +11,3 @@ To see pages about modding, check these out:
 - [Character JSON Documentation](CHARACTER_JSON_DOCUMENTATION)
 - [Character Animation Documentation](CHARACTER_ANIMATION_DOCUMENTATION)
 - [Character Style Guide](CHARACTER_STYLE_GUIDE)
-
-# [Back To README](../README.md)
