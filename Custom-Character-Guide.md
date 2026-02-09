@@ -21,17 +21,17 @@ All character sprites are stored using the Starling Format. It is composed of a 
 
 Manually editing each frame will be a tedious process, but Adobe Animate/Macromedia Flash has a built-in function that converts selected animation objects (called _Symbols_) into a Starling spritesheet.
 
-![Press 'Generate Sprite Sheet' to export.'](images/sprite_sheet_generation.png)
+![Press 'Generate Sprite Sheet' to export.'](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/sprite_sheet_generation.png)
 
 *Press 'Generate Sprite Sheet' to export.*
 
 When prompted, set the **'Data format'** to either `Starling` or `Sparrow v2`, and the destination folder to be `images/game/characters/<YOUR-CHARACTER-ID-HERE>` in your addon folder.
 
-![Setting 'Data format' to Sparrow v2.](images/sprite_sheet_data_format.png)
+![Setting 'Data format' to Sparrow v2.](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/sprite_sheet_data_format.png)
 
 *Setting 'Data format' to Sparrow v2.*
 
-![Setting destination.](images/sprite_sheet_destination.png)
+![Setting destination.](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/sprite_sheet_destination.png)
 
 *Setting destination.*
 
@@ -44,7 +44,7 @@ When the character explodes, particles that resemble shed skin tissue will be sp
 
 Each particle is stored in the `scraps` folder in the `characters` folder, as a horizontal grid of square sub-images.
 
-![Five scrap sprites, arranged in a row, with square bounding boxes.](images/scraps.png)
+![Five scrap sprites, arranged in a row, with square bounding boxes.](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/scraps.png)
 
 *Five scrap sprites, arranged in a row, with square bounding boxes.*
 
@@ -52,5 +52,3 @@ Each particle is stored in the `scraps` folder in the `characters` folder, as a 
 Animations are allowed to a sound effect to be played with them.
 
 [This section is a stub. It will be expanded soon]
-
-# [Back To Main Page](MAIN_PAGE.md)
