@@ -5,7 +5,7 @@ When a character plays an animation, the name of the animation is evaluated, and
 
 To do this, each animation name follows this format:
 
-![A base name is followed by a suffix and afterwards a pressure value.](images/animation_name_format.png)
+![A base name is followed by a suffix and afterwards a pressure value.](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/animation_name_format.png)
 
 *A base name is followed by a suffix and afterwards a pressure value.*
 
@@ -155,5 +155,3 @@ Determines whether the animation is forcibly looped or not. Default value is `fa
 ### "soundPaths"
 #### Array of Strings
 The paths of sounds that would be played at the start of the animation. Sound paths are randomly picked.
-
-# [Back To Main Page](MAIN_PAGE.md)
