@@ -129,29 +129,29 @@ All animations are registered in their JSON file in the `sprites` folder in orde
 Each object consists of the following attributes:
 
 ### "name"
-#### String
+**String**<br>
 Not to be confused with `"prefix"`, this is the name of the animation used IN-GAME to play animations.
 
 ### "prefix"
-#### String
+**String**<br>
 Not to be confused with `"name"`, this is the name of the animation that is referred in the spritesheet (the XML file).
 
 ### "fps"
-#### Integer
+**Integer**<br>
 The framerate of the animation. It refers to how many frames to be displayed in one second. Default value is `24`.
 
 ### "offset"
-#### Array of Integers
+**Array of Integers**<br>
 The offset of the animation. First value determines the offset in the X position (left and right, **negative for left**). Second value determines the offset in the Y position (up and down, **negative for up**). Default value is `[0, 0]`.
 
 ### "indices"
-#### Array of Integers
+**Array of Integers**<br>
 The used frame indices of the animation. Frames with the index that are not in the array will not be displayed. Leave empty if not required. Default value is `[]`.
 
 ### "loop"
-#### Boolean
+**Boolean**<br>
 Determines whether the animation is forcibly looped or not. Default value is `false`.
 
 ### "soundPaths"
-#### Array of Strings
+**Array of Strings**<br>
 The paths of sounds that would be played at the start of the animation. Sound paths are randomly picked.
