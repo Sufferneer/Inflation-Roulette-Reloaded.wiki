@@ -1,7 +1,7 @@
 # Character JSON Documentation
 This document will be split into two parts; one for gameplay variables, and one for sprite variables.
 ## Gameplay Variables
-Gameplay variables are used for determining the Max Pressure, Skills, and other stats used for actual gameplay. Every character's gameplay variables are stored in `data/characters/<CHARATCER ID>.json`.
+Gameplay variables are used for determining the Max Pressure, Skills, and other stats used for actual gameplay. Every character's gameplay variables are stored in `data/characters/<CHARATCER ID>/stats.json`.
 ### "name"
 #### String
 The displayed name of the character. Used in Character Cards in the Character Selection menu.
@@ -40,7 +40,7 @@ Skills can be added via this format:
 ```
 Adds Reload (cost: 2 Confidence) and Sabotage (cost: 3 Confidence).
 ## Sprite Variables
-Sprite variables stores all animation data, and some cosmetic variables. They are stored in<br>`data/characters/sprites/<CHARATCER ID>.json`.
+Sprite variables stores all animation data, and some cosmetic variables. They are stored in<br>`data/characters/<CHARATCER ID>/cosmetic.json`.
 ### "spriteSheets"
 #### Array of Strings
 File name of sprite sheets to be used in the `images/game/characters/<CHARATCER ID>` folder.
