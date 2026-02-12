@@ -3,11 +3,11 @@ Welcome to the Inflation Roulette: Reloaded Wiki! Here you can find documentatio
 
 ## Compilation
 To see pages about compilation, check these out:
-- [Compilation Guide](COMPILATION_GUIDE.md)
+- [Compilation Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Compilation-Guide)
 
 ## Modding
 To see pages about modding, check these out:
-- [Custom Character Guide](CUSTOM_CHARACTER_GUIDE)
-- [Character JSON Documentation](CHARACTER_JSON_DOCUMENTATION)
-- [Character Animation Documentation](CHARACTER_ANIMATION_DOCUMENTATION)
-- [Character Style Guide](CHARACTER_STYLE_GUIDE)
+- [Custom Character Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Custom-Character-Guide)
+- [Character JSON Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-JSON-Documentation)
+- [Character Animation Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-Animation-Documentation)
+- [Character Style Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-Style-Guide)
