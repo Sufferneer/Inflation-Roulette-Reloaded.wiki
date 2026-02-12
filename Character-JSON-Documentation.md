@@ -46,7 +46,7 @@ Sprite variables stores all animation data, and some cosmetic variables. They ar
 File name of sprite sheets to be used in the `images/game/characters/<CHARATCER ID>` folder.
 ### "animations"
 **Array of Objects**<br>
-Stores animation data for all animations that is used in the game. For a detailed explanation, see [Character Animation Documentation · JSON Animation Format](CHARACTER_ANIMATION_DOCUMENTATION.md#json-animation-format)
+Stores animation data for all animations that is used in the game. For a detailed explanation, see [Character Animation Documentation · JSON Animation Format](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-Animation-Documentation#json-animation-format)
 ### "antialiasing"
 **Boolean**<br>
 Whether the character's sprites are rendered smoothly.
