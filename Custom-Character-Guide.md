@@ -7,25 +7,25 @@ These are the suggested tools that you would need:
 - Any high-level text/code editor (e.g. Visual Studio Code)
 
 ## Style Guide
-It is highly recommended that you read the [Character Style Guide](CHARACTER_STYLE_GUIDE.md) before you proceed to learn what and what not to implement before you plan on creating.
+It is highly recommended that you read the [Character Style Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-Style-Guide) before you proceed to learn what and what not to implement before you plan on creating.
   
 ## Creating Character JSON Files
 There are two JSON files that are used for each character. One for its gameplay parameters (e.g. Max Pressure), and one for its animations and cosmetic parameters (e.g. Creaking Threshold).
 
-You can copy `goober.json` and `sprites/goober.json` in `data/characters` as templates and tweak their values to your liking.
+You can copy `goober/stats.json` and `goober/cosmetic.json` in `data/characters` as templates and tweak their values to your liking.
 
-For the full documentation of JSON attributes, please read the [Character JSON Documentation](CHARACTER_JSON_DOCUMENTATION.md).
+For the full documentation of JSON attributes, please read the [Character JSON Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-JSON-Documentation).
 
 ## Creating Character Sprites
 All character sprites are stored using the Starling Format. It is composed of a PNG texture atlas and a XML that stores the position, and size of every animation frame.
 
-Manually editing each frame will be a tedious process, but Adobe Animate/Macromedia Flash has a built-in function that converts selected animation objects (called _Symbols_) into a Starling spritesheet.
+Manually editing each frame will be a tedious process, but Adobe Animate/Macromedia Flash has a built-in function that converts selected animation objects (called _Symbols_) into a Starling sprite sheet.
 
 ![Press 'Generate Sprite Sheet' to export.'](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/sprite_sheet_generation.png)
 
 *Press 'Generate Sprite Sheet' to export.*
 
-When prompted, set the **'Data format'** to either `Starling` or `Sparrow v2`, and the destination folder to be `images/game/characters/<YOUR-CHARACTER-ID-HERE>` in your addon folder.
+When prompted, set the **'Data format'** to either `Starling` or `Sparrow v2`, and the destination folder to be `images/game/characters/<YOUR-CHARACTER-ID-HERE>` in your add-on folder.
 
 ![Setting 'Data format' to Sparrow v2.](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/sprite_sheet_data_format.png)
 
@@ -37,7 +37,7 @@ When prompted, set the **'Data format'** to either `Starling` or `Sparrow v2`, a
 
 Once it is all set and done, click **Export**.
 
-For documentation regarding animation names and JSON attributes, please read [Character Animation Documentation](CHARACTER_ANIMATION_DOCUMENTATION.md).
+For documentation regarding animation names and JSON attributes, please read [Character Animation Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-Animation-Documentation).
 
 ## Creating Scrap Particles
 When the character explodes, particles that resemble shed skin tissue will be spawned and launched away from the player's position, fluttering in the air until fading away on the ground.
