@@ -32,7 +32,7 @@ The game only supports Windows, Linux and HTML as of now. For the game to build 
 	- Windows 10/11 SDK
 
 ### Linux
-1. install gcc (GNU Compiler Collection) through your package manager
+1. Install gcc (GNU Compiler Collection) through your package manager
 
 
 ### HTML
