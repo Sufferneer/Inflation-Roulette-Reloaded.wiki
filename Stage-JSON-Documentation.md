@@ -18,7 +18,7 @@ Suggested values: `[-640, -240, 2560, 1080]`
 ## backgroundObjects
 **Array of Objects**<br>
 Sprites present in the background of the stage. Layered under characters.<br>
-[[More information about Stage Objects]]()
+[[More information about Stage Objects]](https://github.com/Sufferneer/Inflation-Roulette/wiki/Stage-Object-Documentation)
 
 ## characterX
 **Array of Floats**<br>
@@ -40,9 +40,9 @@ The panning factor of the Pump Gun. Panning factor is the rate at which a sprite
 ## tableObjects
 **Array of Objects**<br>
 Sprites present in the stage. Layered over `backgroundObjects`; over characters but under the Pump Gun.<br>
-[[More information about Stage Objects]]()
+[[More information about Stage Objects]](https://github.com/Sufferneer/Inflation-Roulette/wiki/Stage-Object-Documentation)
 
 ## foregroundObjects
 **Array of Objects**<br>
 Sprites present in the foreground of the stage. Layered over `tableObjects`.<br>
-[[More information about Stage Objects]]()
+[[More information about Stage Objects]](https://github.com/Sufferneer/Inflation-Roulette/wiki/Stage-Object-Documentation)
