@@ -143,10 +143,6 @@ Not to be confused with `"name"`, this is the name of the animation that is refe
 **Integer**<br>
 The framerate of the animation. It refers to how many frames to be displayed in one second. Default value is `24`.
 
-### "offset"
-**Array of Integers**<br>
-The offset of the animation. First value determines the offset in the X position (left and right, **negative for left**). Second value determines the offset in the Y position (up and down, **negative for up**). Default value is `[0, 0]`.
-
 ### "indices"
 **Array of Integers**<br>
 The used frame indices of the animation. Frames with the index that are not in the array will not be displayed. Leave empty if not required. Default value is `[]`.
