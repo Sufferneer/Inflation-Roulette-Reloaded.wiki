@@ -1,6 +1,4 @@
-_Inflation Roulette: Reloaded_ encourages creative expression. However, there are some rules that should be followed for the game to be an enjoyable experience.
-
-**Keep in mind that these are _just suggestions_ if you want to make a custom character for the game.**
+_Inflation Roulette: Reloaded_ encourages creative expression. However, there are some guidelines that should be followed for the game to be an enjoyable experience.
 
 ## Uniform Sprite Dimensions
 Although offsets for each character animation can be tweaked, it is not suggested that you solely rely on offset tweaking for your sprites. Characters can be mirrored, so their animation offsets may break upon doing so. All frames should be uniform in bounding box width and height.
