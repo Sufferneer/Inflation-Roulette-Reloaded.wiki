@@ -12,6 +12,6 @@
 ## Metadata
 > - [Addon Metadata Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Addon-Metadata-Documentation)
 ## Manual Guides
-> - [Custom Character Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Custom-Character-Manual)
+> - [Custom Character Manual](https://github.com/Sufferneer/Inflation-Roulette/wiki/Custom-Character-Manual)
 ## Style Guides
 > - [Character Style Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-Style-Guide)
