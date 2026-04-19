@@ -81,5 +81,6 @@ For Y, negative values move the camera up; positive values move the camera down.
 **Array of Integers**<br>
 When popped, how much should the camera be offset when focusing on the character.
 The first value is the X position offset while the second value is the Y position offset.
-### "pointerOffset"
-**(UNUSED) Array of Integers**<br>
+### "headParticleOffset"
+**Array of Integers**<br>
+The position relative to the character to spawn particles at. Particles include Amnesia Swirls and Skill Indicators particles.
