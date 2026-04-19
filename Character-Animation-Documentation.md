@@ -102,6 +102,9 @@ This animation does not loop and ends with the last frame.
 ### win
 Plays when player has played the `preWin` animation after a short interval.
 
+### amnesic
+Plays when player is targeted with the _Amnesia_ skill.
+
 This animation does not loop and ends with the last frame.
 
 # JSON Animation Format
