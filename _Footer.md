@@ -1,0 +1,13 @@
+# Navigation
+- [Home](https://github.com/Sufferneer/Inflation-Roulette/wiki)
+- Compilation
+  - [Compilation Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Compilation-Guide)
+- Characters
+  - [Character JSON Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-JSON-Documentation)
+  - [Character Animation Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-Animation-Documentation)
+- Metadata
+  - [Addon Metadata Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Addon-Metadata-Documentation)
+- Instructions
+  - [Custom Character Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Custom-Character-Guide)
+- Style Guides
+  - [Character Style Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-Style-Guide)
