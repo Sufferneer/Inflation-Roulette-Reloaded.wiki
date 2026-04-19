@@ -7,6 +7,8 @@
 ## Stages
 > - [Stage JSON Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Stage-JSON-Documentation)
 > - [Stage Object Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Stage-Object-Documentation)
+## Game Modes
+> - [Game Mode JSON Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Game-Mode-JSON-Documentation)
 ## Metadata
 > - [Addon Metadata Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Addon-Metadata-Documentation)
 ## Manual Guides
