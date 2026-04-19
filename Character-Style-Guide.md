@@ -27,12 +27,12 @@ _Inflation Roulette_ is supposed to be a game without any dialogue. Unless they 
 ## Keep Your Actions Short
 I am fully aware that there will be people animating a whole cutscene for just shooting something, but please, try to keep the animations at just the right length; at most 3 seconds.
 
-The amount of frames determine the length of the animation.
+The amount of frames determines the length of the animation.
 Empty frames are pauses in-between actions. Try to keep them at most 2 seconds to avoid any awkwardness.
 
-![The amount of frames determine the length of the animation.](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/animation_length.png)
+![The amount of frames determines the length of the animation.](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/animation_length.png)
 
-*The amount of frames determine the length of the animation.*
+*The amount of frames determines the length of the animation.*
 
 ## Have Fun
 Most importantly, try to keep yourself from ending it all.
