@@ -1,4 +1,3 @@
-# Custom Character Guide
 So, you have decided to do the cardinal sin of making your very own character in _Inflation Roulette_. Here are some steps that you need to follow.
 
 ## Recommended Setup
