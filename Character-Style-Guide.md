@@ -1,4 +1,3 @@
-# Character Style Guide
 _Inflation Roulette: Reloaded_ encourages creative expression. However, there are some rules that should be followed for the game to be an enjoyable experience.
 
 **Keep in mind that these are _just suggestions_ if you want to make a custom character for the game.**
