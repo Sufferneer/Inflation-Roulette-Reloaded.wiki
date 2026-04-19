@@ -16,7 +16,7 @@ You can copy `goober/stats.json` and `goober/cosmetic.json` in `data/characters`
 For the full documentation of JSON attributes, please read the [Character JSON Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-JSON-Documentation).
 
 ## Creating Character Sprites
-All character sprites are stored using the Starling Format. It is composed of a PNG texture atlas and a XML that stores the position, and size of every animation frame.
+All character sprites are stored using the Starling Format. It is composed of a PNG texture atlas and an XML that stores the position, and size of every animation frame.
 
 Manually editing each frame will be a tedious process, but Adobe Animate/Macromedia Flash has a built-in function that converts selected animation objects (called _Symbols_) into a Starling sprite sheet.
 
