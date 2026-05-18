@@ -8,8 +8,17 @@ The name of the stage object.
 The image path of the stage object's sprite. Located in the `images/game/stages/<STAGE ID>/` folder, excluding the file extension text
 
 ## position
-**Array of Floats**<br>
-The position of the stage object.
+**Array of Strings**<br>
+The position of the stage object. Positions are stored as strings and parsed via something I like to call ***Semantic Positioning***.
+### Semantic Positioning
+Basically, positions can be either relative (relative to the center position of the screen) or absolute (relative to (0, 0)).<br>
+For absolute positions, a value can be just a plain float.<br>
+For relative positions, a value should start with the letter `c`, optionally followed by either a plus or minus sign `+`/`-` and a float. `+` offsets the object rightwards (X-Axis) or downwards (Y-Axis) while `-` offsets the object leftwards (X-Axis) or upwards (Y-Axis).
+#### Examples
+`["200", "-500"]` would position the object to (200, -500) on the screen.<br>
+`["c", "c+100"]` would first position the object to the center of the screen, then for the Y-Axis, offset it downwards by 100 pixels.<br>
+`["c-220.5", "100.5"]` would first position the object's X-position to the center of the screen, offset leftwards by 220.5 pixels. and the Y-position to 100.5.<br><br>
+It is **highly recommended** for stage objects to use relative positioning to prevent errorenous positions on other aspect ratios.
 
 ## angle
 **(OPTIONAL), Float**<br>
