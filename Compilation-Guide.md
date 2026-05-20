@@ -34,11 +34,30 @@ The game only supports Windows, Linux and HTML as of now. For the game to build 
 
 ### Linux
 1. Install gcc (GNU Compiler Collection) through your package manager
+2. Open a command prompt in the project root folder and run `lime setup linux`
 
+### Android
+2. Open a command prompt in the project root folder and run `lime setup android`
+2. Follow the instructions.
+[This is still a WIP]
 
 ### HTML
 The game compiles without additional setup.
 
-
 ## Building
-Run `lime test <PLATFORM>` to build and launch the game for your platform. (for example, `lime test windows`)
+Run `lime test <PLATFORM>` to build and launch the game for your platform. (for example, `lime test windows`)<br>
+When first compiling the game, you may encounter a prompt like this:
+```
+This version of hxcpp (<project directory>\.haxelib\hxcpp\git/) appears to be a source/developement version.
+Before this can be used, you need to:
+ 1. Rebuild the main command-line tool, this can be done with:
+     cd tools/hxcpp
+     haxe compile.hxml
+ 2. FOR HXCPP API < 330:
+    Build the binaries appropriate to your system(s), this can be done with:
+     cd project
+     neko build.n
+
+Would you like to do this now [y/n]
+```
+**Type `y` to proceed.**
