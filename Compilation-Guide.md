@@ -19,10 +19,19 @@ Although you can download the source code straight from the GitHub repository, i
 2. Extract the zip file's contents to your desired directory.
 
 ### II - Installing Dependencies
+There are two ways to go through about this:
+#### Setup Script Option (easier):
 1. Open the project folder, and go to the `dev/setupScripts/` folder.
 2. Run the setup script depending on your device.
 	- If you're compiling for **Windows**, run `windows.bat`.
 	- If you're compiling for **Linux** or **macOS**, run `unix.sh`.
+#### Haxe Module Manager Option (easier):
+Open a command prompt in the project root folder and enter:
+```
+haxelib --global install hmm
+haxelib --global run hmm setup
+hmm install
+```
 
 ## Platform-Dependent Setup
 The game only supports Windows, Linux and HTML as of now. For the game to build on your desired platform, follow these instructions:
