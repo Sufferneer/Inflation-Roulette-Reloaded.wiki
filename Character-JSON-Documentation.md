@@ -81,6 +81,75 @@ For Y, negative values move the camera up; positive values move the camera down.
 **Array of Integers**<br>
 When popped, how much should the camera be offset when focusing on the character.
 The first value is the X position offset while the second value is the Y position offset.
-### "headParticleOffset"
-**Array of Integers**<br>
-The position relative to the character to spawn particles at. Particles include Amnesia Swirls and Skill Indicators particles.
+### "particleOffset"
+**Dictionary of Array of Integers**<br>
+Used to determine the position for where particles should spawn relative to the player.<br>
+For the positions, the positions are always relative to the player's origin (set at `"originPosition"`).<br>
+The keys used are: `"over"`, `"mouth"`, `"navel"`, `"gunShoot"`, and `"gunSkill"`.
+#### "over"
+Used for skill indicators, amnesia swirls, dizzy swirls
+#### "mouth"
+Will be used in the future for burping and reflux (basically imagine overinflating, and liquid comes outta your mouth or something, disgusting)
+#### "navel"
+Used for scrap spawning position. Will be used in the future for navel leakages
+#### "gunShoot"
+Used for spawing bullet casings when firing gun
+#### "gunSkill"
+Used for spawning bullet casings when using a skill (sadly cannot be assigned for multiple skills)
+
+Each sub-array is stored in their respective arrays. The first array is used when the character's pressure is at 0; the second array is used for 1, and so on. The last array is used when the character is inflated, and the array before the last array is used when the character is popped. 
+
+You must include all values even if your character has popping disabled.
+
+The resulting redundant value will not be used, so you can just set it to `[0, 0]`.
+
+#### Example
+```
+"particleOffsets": {
+    "over": [
+       [0, -480],
+       [0, -480],
+       [0, -480],
+       [0, -480],
+       [0, -480],
+       [-160, -180],
+       [-100, -460]
+    ],
+    "mouth": [
+       [0, -340],
+       [0, -340],
+       [0, -340],
+       [0, -350],
+       [0, -360],
+       [-100, -70],
+       [-80, -350]
+    ],
+    "navel": [
+       [10, -220],
+       [40, -215],
+       [70, -210],
+       [100, -205],
+       [130, -200],
+       [40, -90],
+       [150, -150]
+    ],
+    "gunShoot": [
+       [0, -310],
+       [0, -310],
+       [0, -310],
+       [0, -330],
+       [0, -350],
+       [0, 0],
+       [0, 0]
+    ],
+    "gunSkill": [
+       [0, -250],
+       [0, -250],
+       [0, -250],
+       [0, -290],
+       [0, -330],
+       [0, 0],
+       [0, 0]
+    ]
+}
+```
