@@ -25,7 +25,7 @@ There are two ways to go through about this:
 2. Run the setup script depending on your device.
 	- If you're compiling for **Windows**, run `windows.bat`.
 	- If you're compiling for **Linux** or **macOS**, run `unix.sh`.
-#### Haxe Module Manager Option (easier):
+#### Haxe Module Manager (`hmm`) Option (reliable):
 Open a command prompt in the project root folder and enter:
 ```
 haxelib --global install hmm
