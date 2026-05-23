@@ -16,3 +16,4 @@
 ## Style Guides
 > - [Character Style Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-Style-Guide)
 > - [Stage Style Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Stage-Style-Guide)
+> - [Art Style Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Art-Style-Guide)
