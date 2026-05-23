@@ -1,6 +1,6 @@
 # Navigation
 ## Compilation
-> - [Compilation Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Compilation-\--Compilation-Guide)
+> - [Compilation Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Compilation-|-Compilation-Guide)
 ## Characters
 > - [Character JSON Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Characters---Character-JSON-Documentation)
 > - [Character Animation Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Characters---Character-Animation-Documentation)
