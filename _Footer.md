@@ -11,8 +11,8 @@
 > - [Gamemode JSON Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Gamemodes---Gamemode-JSON-Documentation)
 ## Metadata
 > - [Addon Metadata Documentation](https://github.com/Sufferneer/Inflation-Roulette/wiki/Metadata---Addon-Metadata-Documentation)
-## Manual Guides
-> - [Custom Character Manual](https://github.com/Sufferneer/Inflation-Roulette/wiki/Manual-Guides---Custom-Character-Manual)
+## Manual
+> - [Custom Character Manual](https://github.com/Sufferneer/Inflation-Roulette/wiki/Manual---Custom-Character-Manual)
 ## Style Guides
 > - [Character Style Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Style-Guides---Character-Style-Guide)
 > - [Stage Style Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Style-Guides---Stage-Style-Guide)
