@@ -15,3 +15,4 @@
 > - [Custom Character Manual](https://github.com/Sufferneer/Inflation-Roulette/wiki/Custom-Character-Manual)
 ## Style Guides
 > - [Character Style Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Character-Style-Guide)
+> - [Stage Style Guide](https://github.com/Sufferneer/Inflation-Roulette/wiki/Stage-Style-Guide)
