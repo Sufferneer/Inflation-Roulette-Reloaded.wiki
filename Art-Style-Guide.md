@@ -24,7 +24,7 @@ If you're using ibisPaint, here's my brush QR code.
 ## Digits
 In most of the time, character in-game sprites have no visible fingers. Instead, hands and feet are drawn as simple Roblox-like stubs. Drawing lines on the hands/feet is optional to resemble paws, and pink circles/blobs can be added to resemble beans. This choice is merely for simplicity for the sake of facilitating drawing sprites.
 
-If your character is doing a pose using their hands (1-3 fingers extended), digits can be drawn.
+If your character is doing a pose using their hands (2-3 fingers extended), digits can be drawn.
 
 ![Digits are only drawn for complex hand poses](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/artStyle/digit_guide.png)
 
