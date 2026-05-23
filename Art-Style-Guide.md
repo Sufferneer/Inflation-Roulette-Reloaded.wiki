@@ -4,6 +4,8 @@ Although a bit of art uniformity can be good, there are a few reasons not to do 
 - Inflation Roulette: Reloaded likes artistic diversity
 - Inflation Roulette: Reloaded is a collaborative project for all (as long as you're an adult and not problematic).
 
+![Sufferneer Dynamix Brush v2](https://github.com/Sufferneer/Inflation-Roulette/blob/main/assets/images/ui/menus/extras/gallery/images/community/communityRender.png)
+
 But if you still insist on creating a "vanilla" add-on, read this to follow along.
 
 Keep in mind that this isn't a comprehensive guide as some details may be left out.
@@ -13,13 +15,18 @@ Since the IRR Art Style is literally just mine but toned down a bit, follow thes
 ## Program
 Most art done in Inflation Roulette: Reloaded is done on _**ibisPaint X**_, except for button icons, simple UI elements, and gradients, which are done on _**Paint.NET**_, but I believe any hobbyist drawing app like Krita or Clip Studio Paint would work too. Using Aesprite or Paint.NET is **NOT recommended** for character sprites and complex art.
 ## Brush
-For the lines, I use a binary brush with velocity thinning (thickness decreases as speed increases), with a bit of random fuzz in it to give it the roughness it has. The maximum brush size is **5px**, and the thinnest it can get is **2px**.
+For the lines, I use a _binary brush_ with _velocity thinning_ (thickness decreases as speed increases), with a bit of random fuzz in it to give it the roughness it has. The maximum brush size is **5px**, and the thinnest it can get is **2px**.
 
 The brush is created using ibisPaint X, but I believe this brush can be recreated in any hobbyist digital art application.
 
 If you're using ibisPaint, here's my brush QR code.
 
 ![Sufferneer Dynamix Brush v2](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/artStyle/sufferneer_dynamix.png)
+
+## Height/Scale
+The picture just speaks for itself.
+
+![](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/height_comparison.png)
 
 ## Digits
 In most of the time, character in-game sprites have no visible fingers. Instead, hands and feet are drawn as simple Roblox-like stubs. Drawing lines on the hands/feet is optional to resemble paws, and pink circles/blobs can be added to resemble beans. This choice is merely for simplicity for the sake of facilitating drawing sprites.
@@ -82,3 +89,5 @@ Key notes to point here:
 
 # Try To Keep Everything Together
 Depending on your skill level, you would either feel like this is easy to replicate, or feel like this art style came straight from the depths of Hell. Either way, we appreciate every single add-on and fanart you made for us and would like you all to not stop creating other works of art.
+
+![](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/artStyle/ai_slop.png)
