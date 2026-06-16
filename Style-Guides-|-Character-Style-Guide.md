@@ -3,14 +3,14 @@ _Inflation Roulette: Reloaded_ encourages creative expression. However, there ar
 ## Uniform Sprite Dimensions
 Although offsets for each character animation can be tweaked, it is not suggested that you solely rely on offset tweaking for your sprites. Characters can be mirrored, so their animation offsets may break upon doing so. All frames should be uniform in bounding box width and height.
 
-![For Goober's spritesheet, all frames are bounded by a 640px x 640px box.](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/same_frame_bounding_box.png)
+![For Goober's spritesheet, all frames are bounded by a 640px x 640px box.](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/blob/main/docs/images/same_frame_bounding_box.png)
 
 *For Goober's spritesheet, all frames are bounded by a 640px x 640px box.*
 
 ## Your Character, Your Art
 Of course, not saying that you mustn't follow the art style, but as of now, all character sprites made are measly programmer art. Artists are encouraged to draw and animate with their own style, and there is nothing wrong about it.
 
-![Goober hanging out with OCs of different art styles.](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/any_art_style_welcome.png)
+![Goober hanging out with OCs of different art styles.](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/blob/main/docs/images/any_art_style_welcome.png)
 
 *Goober hanging out with OCs of different art styles.*
 
@@ -20,7 +20,7 @@ Fun is allowed as long as it feels fair and reasonable. The part of the fun is t
 ## Stay Silent
 _Inflation Roulette_ is supposed to be a game without any dialogue. Unless they are non-lingual interjections, all characters in this game should not say any voicelines to not break the immersion of the game.
 
-![Goober is only allowed to speak in interjections; not a passage from a Macintosh ad.](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/no_dialogue.png)
+![Goober is only allowed to speak in interjections; not a passage from a Macintosh ad.](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/blob/main/docs/images/no_dialogue.png)
 
 *Goober is only allowed to speak in interjections; not a passage from a Macintosh ad.*
 
@@ -30,7 +30,7 @@ I am fully aware that there will be people animating a whole cutscene for just s
 The amount of frames determines the length of the animation.
 Empty frames are pauses in-between actions. Try to keep them at most 2 seconds to avoid any awkwardness.
 
-![The amount of frames determines the length of the animation.](https://github.com/Sufferneer/Inflation-Roulette/blob/main/docs/images/animation_length.png)
+![The amount of frames determines the length of the animation.](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/blob/main/docs/images/animation_length.png)
 
 *The amount of frames determines the length of the animation.*
 
