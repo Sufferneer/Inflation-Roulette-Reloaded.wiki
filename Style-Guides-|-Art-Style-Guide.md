@@ -10,7 +10,8 @@ Since the IRR Art Style is literally just mine but toned down a bit, follow thes
 ## Program
 Most art done in Inflation Roulette: Reloaded is done on _**ibisPaint X**_, except for button icons, simple UI elements, and gradients, which are done on _**Paint.NET**_, but I believe any hobbyist drawing app like Krita or Clip Studio Paint would work too. Using Aesprite or Paint.NET is **NOT recommended** for character sprites and complex art.
 ## Anti-Aliasing
-***DO NOT ENABLE ANTIALIASING.*** The game's art style core part is the lack of antialiasing.
+***DO NOT ENABLE ANTIALIASING.*** The game's art style core part is the lack of antialiasing in line work. When scaling or rotating elements, be sure to turn on *Nearest Neighbor* to prevent unintentional anti-aliasing.
+
 ![No Antialiasing](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/blob/main/docs/images/artStyle/antialiasing.png)
 ## Brush
 For the lines, I use a _binary brush_ with _velocity thinning_ (thickness decreases as speed increases), with a bit of random fuzz in it to give it the roughness it has. The maximum brush size is **5px**, and the thinnest it can get is **2px**.
