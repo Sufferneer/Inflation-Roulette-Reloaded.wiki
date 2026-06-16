@@ -1,5 +1,5 @@
-# Before You Start
-![Sufferneer Dynamix Brush v2](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/blob/main/assets/images/ui/menus/extras/gallery/images/community/communityRender.png)
+# Introduction
+![](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/blob/main/assets/images/ui/menus/extras/gallery/images/community/communityRender.png)
 
 If you want to follow the art style of the game, read this to follow along.
 
