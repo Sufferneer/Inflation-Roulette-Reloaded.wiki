@@ -1,7 +1,7 @@
 # Before You Start
 ![Sufferneer Dynamix Brush v2](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/blob/main/assets/images/ui/menus/extras/gallery/images/community/communityRender.png)
 
-But if you still insist on creating a "vanilla" add-on, read this to follow along.
+If you want to follow the art style of the game, read this to follow along.
 
 Keep in mind that this isn't a comprehensive guide.
 
