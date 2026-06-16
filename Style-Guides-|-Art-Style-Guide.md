@@ -1,14 +1,9 @@
 # Before You Start
-Although a bit of art uniformity can be good, there are a few reasons not to do this:
-- Inflation Roulette: Reloaded encourages you to use your own art style
-- Inflation Roulette: Reloaded likes artistic diversity
-- Inflation Roulette: Reloaded is a collaborative project for all (as long as you're an adult and not problematic).
-
 ![Sufferneer Dynamix Brush v2](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/blob/main/assets/images/ui/menus/extras/gallery/images/community/communityRender.png)
 
 But if you still insist on creating a "vanilla" add-on, read this to follow along.
 
-Keep in mind that this isn't a comprehensive guide as some details may be left out.
+Keep in mind that this isn't a comprehensive guide.
 
 # Basics
 Since the IRR Art Style is literally just mine but toned down a bit, follow these and you're basically done.
