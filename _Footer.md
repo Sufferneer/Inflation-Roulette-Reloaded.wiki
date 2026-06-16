@@ -2,7 +2,7 @@
 ## Compilation
 > - [Compilation Guide](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/wiki/Compilation-|-Compilation-Guide)
 ## Style Guides
-> - [Art Style Guide](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/wiki/Style-Guides-|-Art-Style-Guide)
+> - [Art Style Guide](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/wiki/Style-Guide-%7C-Art-Style-Guide)
 > - [Character Style Guide](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/wiki/Style-Guides-|-Character-Style-Guide)
 > - [Stage Style Guide](https://github.com/Sufferneer/Inflation-Roulette-Reloaded/wiki/Style-Guides-|-Stage-Style-Guide)
 ## Characters
